@@ -49,9 +49,9 @@ def run_upimulator_task(application, data_prep, output_file="t.txt"):
 def main():
     # 定义所有任务配置
     tasks = [
-             {"name": "TS", "data_prep": 2048},
+             #{"name": "TS", "data_prep": 2048},
             # {"name": "BS", "data_prep": 4096},
-              #{"name": "VA", "data_prep": 131072},
+              {"name": "VA", "data_prep": 131072},
             # {"name": "HST-S", "data_prep": 65536},
              #{"name": "GEMV", "data_prep": 256},
             # {"name": "RED", "data_prep": 131072},
